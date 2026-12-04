@@ -1,0 +1,12 @@
+// Leetcode 1910 : Remove All Occrance Of A Substring
+
+class Solution {
+public:
+    string removeOccurrences(string s, string part) {
+        while (s.find(part) != string::npos) {
+            int pos = s.find(part);
+            s.erase(pos, part.length());
+        }
+        return s;
+    }
+};
