@@ -1,4 +1,4 @@
-// Leetcode : 876 Middle of the LinkedIn
+// Leetcode : 876 Middle of the Linked List
 
 class Solution {
 public:
